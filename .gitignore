@@ -1,0 +1,45 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+*.key
+*.pem
+
+# Private configurations
+private/
+*.local.yml
+*.local.yaml
+
+# Docker persistent data
+appdata/
+volumes/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Backups and archives
+backups/
+*.bak
+*.tar
+*.tar.gz
+*.zip
+
+# System and application logs
+logs/
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor configuration
+.vscode/
+.idea/
+*.swp
+
+# Unredacted screenshots
+screenshots/private/
